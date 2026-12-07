@@ -1,5 +1,9 @@
 # Starlight Odyssey — Make the best space exploration game
 
+[![make.fun](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/bhepayours/starlight-odyssey/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/bhepayours/starlight-odyssey/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+
 A complete, original space exploration game that runs offline in a desktop
 browser from static files. No network requests, no libraries — vanilla JS
 (canvas 2D) only.
